@@ -1,0 +1,44 @@
+{
+  "name": "mcp-enterprise-data-server",
+  "version": "1.0.0",
+  "description": "企业级MCP多数据源AI查询系统 - 支持PostgreSQL、MySQL、Redis、REST API统一查询",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "inspect": "npx @anthropic/mcp-inspector node dist/index.js",
+    "test": "vitest"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai",
+    "enterprise",
+    "database",
+    "postgresql",
+    "mysql",
+    "redis"
+  ],
+  "author": "Jack Zhu",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/mcp": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "pg": "^8.13.1",
+    "mysql2": "^3.12.0",
+    "redis": "^4.7.0",
+    "zod": "^3.24.1",
+    "winston": "^3.17.0",
+    "dotenv": "^16.4.7",
+    "axios": "^1.7.9"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
